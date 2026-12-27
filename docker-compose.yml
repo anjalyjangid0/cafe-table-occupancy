@@ -1,0 +1,26 @@
+services:
+
+  mediamtx:
+    image: bluenviron/mediamtx:latest
+    ports:
+      - "8554:8554"
+    environment:
+      MTX_RTSPTRANSPORTS: tcp
+    restart: unless-stopped
+
+  cafe-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: cafe-occupancy:1.0
+    ports:
+      - "8000:8000"
+    environment:
+      RTSP_URL: rtsp://mediamtx:8554/cafe
+      CUDA_VISIBLE_DEVICES: ""
+    volumes:
+      - ./logs:/app/logs
+      - ./config:/app/config:ro
+    depends_on:
+      - mediamtx
+    restart: unless-stopped

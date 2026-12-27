@@ -1,0 +1,47 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Generated logs
+logs/
+*.jsonl
+*.log
+
+# Video files
+videos/
+*.mp4
+*.avi
+*.mkv
+
+# Unused model weights
+yolo11n.pt
+
+# Ultralytics generated files
+.ultralytics/
+runs/
+
+# Temporary files
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Test coverage
+.coverage
+htmlcov/
+config/zones_backup.json
+
+yolov8n.pt
+config/zones_backup.json
