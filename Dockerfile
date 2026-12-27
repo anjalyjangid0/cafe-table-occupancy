@@ -36,7 +36,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY src/ ./src/
 COPY config/ ./config/
 COPY tests/ ./tests/
-COPY yolov8n.pt .
+RUN python -c "from ultralytics import YOLO; YOLO('yolov8n.pt')"
 
 # Create required directories
 RUN mkdir -p /app/logs /app/.ultralytics
