@@ -70,6 +70,12 @@ JSONL Event Logger    FastAPI REST API
 - Docker Compose
 - FFmpeg
 - Git
+### Clone the Repository
+
+```bash
+git clone https://github.com/anjalyjangid0/cafe-table-occupancy.git
+cd cafe-table-occupancy
+```
 
 ### Prepare Sample Video
 
@@ -83,7 +89,11 @@ Create a `videos` directory and save the video as:
 videos/cafe.mp4
 ```
 
-Ensure the YOLOv8n model weights (`yolov8n.pt`) are available in the project root.
+### Model Weights
+
+The YOLOv8n model weights (`yolov8n.pt`) are automatically downloaded during the Docker build.
+
+An internet connection is required for the initial build. Model weights are not included in the Git repository.
 
 ### Start Docker Containers
 
